@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+
+    text-align: center;
+    color: #ffffff;
+    padding: 10px;
+
+}
+
+
+body {
+
+    background-color: #14213d;             /* using color palate*/
+}
+
+
+#container {
+
+    padding: 12px;
+    text-align: center;
+    height: 70vmin;
+    width: 70vmin;
+    align-self: center;
+    justify-self: center;
+
+}
+
+#game {
+     margin: 0 auto;
+    padding: 15px;
+    display: flex;
+    flex-wrap: wrap;
+     height: 60vmin;       /* 1vmin equals 1% of the "smaller of" the viewport's width or
+                             height.*/
+    width: 60vmin;
+    gap: 1.5vmin;
+
+}
+
+#restart {
+
+    margin: 0 auto;    /* Centers the button horizontally */
+    height: 7vmin;
+    width: 20vmin;
+    justify-content: center;
+    border-radius:1rem;                     /*1rem = 16px */
+    color: white;
+    border-style: none;
+    font-size: 22px;
+    background-color: #fca311;
+    
+}
+
+/* #1985A1 */
+
+.box {
+
+    height: 18vmin;
+    width: 18vmin;
+    border-style: none;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    font-size: 8vmin;
+    color:#000000 ;
+    background-color:#ffffff;
+
+}
+
+
+.printmsg{
+
+font-size: 5vmin;
+color: #fca311;
+text-align: center;
+
+
+}
+
+.newgame{
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    margin: 0 auto;               /* Centers the button horizontally */
+    height: 7vmin;
+    width: 20vmin;
+    border-radius:1rem;                     /*1rem = 16px */
+    color: white;
+    border-style: none;
+    font-size: 20px;
+    background-color: #fca311;
+    
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
